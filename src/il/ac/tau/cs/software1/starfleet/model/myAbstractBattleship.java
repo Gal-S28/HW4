@@ -25,11 +25,11 @@ public abstract class myAbstractBattleship extends myAbstractSpaceship {
     }
 
     public int getWeaponsCost() {
-        float totalCost = 0;
+        int totalCost = 0;
         for (Weapon weapon : weapons) {
             totalCost += weapon.getAnnualMaintenanceCost();
         }
-        return (int)totalCost;
+        return totalCost;
     }
     
 }
